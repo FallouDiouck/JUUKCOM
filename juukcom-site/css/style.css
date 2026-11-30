@@ -32,6 +32,10 @@
     --k: #ffc72c
 }
 
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px))
